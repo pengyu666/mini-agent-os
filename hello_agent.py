@@ -24,7 +24,7 @@ def chat(messages):
             stream_options={"include_usage": True},
         )
 
-        print("AI：", end="", flush=True)
+        print("彭宇大笨蛋：", end="", flush=True)
         reply_chunks, usage = [], None
         for chunk in stream:
             if chunk.choices and chunk.choices[0].delta.content:
@@ -58,7 +58,7 @@ def main():
     print(f"当前人设：{role_name}（指令：/role 换人设 | /clear 清空记录 | /exit 退出）")
 
     while True:
-        user_input = input("你：").strip()
+        user_input = input("盈盈：").strip()
         if user_input.lower() in ("/exit", "quit"):
             break
         if not user_input:
